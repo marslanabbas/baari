@@ -61,6 +61,7 @@
   function renderOwner() {
     var setup = hasSetup();
     show(setup ? 'app' : 'welcome');
+    document.title = 'Baari — Free salon booking link + appointment diary';
     $('#salonName').textContent = state.salon.name || 'Salon booking, WhatsApp par';
     if (!setup) return;
     // link card
